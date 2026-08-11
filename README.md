@@ -1,7 +1,7 @@
 # Comprehensive Data Type & Feature Comparison
 
 A detailed comparison of data types, memory representations, and type system characteristics across modern and legacy programming languages.
-
+Hold shift and scroll your mouse to scroll horizontally and see all columns.
 | Language | Type System | Integer Types & Sizes | Float / Double | String & Encoding | Character Type | Null / Empty Concept | Arrays & Collections | Type Coercion / Safety |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **C++** | Static, Explicit | `int` (4B typical), `long long` (8B), fixed-width (`int32_t`, `int64_t`) | `float` (4B), `double` (8B), `long double` (8–16B) | `std::string` (Byte), `std::wstring` (Wide char) | `char` (1B), `wchar_t` (2–4B) | `nullptr` (C++11+), `NULL` | Fixed (C-array), Dynamic (`std::vector`) | Strict conversion rules; explicit casting allowed |
